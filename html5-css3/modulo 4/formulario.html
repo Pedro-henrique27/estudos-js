@@ -12,19 +12,30 @@
             width: 400px;
             margin: auto;
             text-align: center;
-            padding-top: 75px;
+            padding-top: 25px;
             border-radius: 15px;
             border: 2px solid black;
             left: 50%;
             top: 50%;
             transform: translate(-50%, -50%);
         }
+        input{
+            border-radius: 10px;
+            height: 30px;
+            width: 100px;
+        }
+        p{
+            padding: 10px;
+        }
+        label{
+            size: 20px;
+        }
     </style>
 </head>
 <body>
 <form action="Documento.php" method="post" autocomplete="on">
 <p>
-<label for="use">Usuario: </label>
+<label for="iuse">Usuario: </label>
 <input type="text" name="use" id="iuse" minlength="5" maxlength="15" size="10" autocomplete="username" required>
 </p>
 <p>

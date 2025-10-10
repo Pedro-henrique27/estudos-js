@@ -452,405 +452,46 @@ body{
 
 /*final da configuração da parte do "projeto"*/
 
-
-
-
-/*configuração da parte de "etapas"*/
+#fasitesc{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(71, 71, 181);
+    background-image: url(imagens/splash\ vermelho\ de\ tinta\ na\ diagonal.png);
+}
 
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
-#etapas{
-    background-color: rgb(171, 50, 41);
-    height: 230vh;
-    width: 100%;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-#etapas{
-    background-color: rgb(171, 50, 41);
-    height: 160vh;
-    width: 100%;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas{
-    background-color: rgb(171, 50, 41);
-    height: 230vh;
-    width: 100%;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas{
-    background-color: rgb(171, 50, 41);
-    height: 230vh;
-    width: 100%;
-}
-}
-
-#etapas > h1{
+#fasitesc > h1{
     text-align: center;
-    padding-top: 70px;
-    font-size: 5em;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    background-image: linear-gradient(to top, #fa570c, #ff9b5d);
-    color: black;
-    background-clip: text;
-    -webkit-background-clip: text;  
-    -webkit-text-fill-color: transparent;
-    font-weight: bold;
-}
-
-/*celular*/
-@media (min-width: 320px) and (max-width: 767.98px){
-#etapas > #linha-do-meio{
-    position: relative;
-    background: linear-gradient(#fa570c, #f77a2d);
-    height: 180vh;
-    width: 4px;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border-radius: 30px;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-    #etapas > #linha-do-meio{
-    position: relative;
-    background: linear-gradient(#fa570c, #f77a2d);
-    height: 130vh;
-    width: 4px;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border-radius: 30px;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas > #linha-do-meio{
-    position: relative;
-    background: linear-gradient(#fa570c, #f77a2d);
-    height: 180vh;
-    width: 4px;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border-radius: 30px;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas > #linha-do-meio{
-    position: relative;
-    background: linear-gradient(#fa570c, #f77a2d);
-    height: 180vh;
-    width: 4px;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    border-radius: 30px;
+    font-size: 1.6em;
+    padding-top: 60px;
 }
 }
 
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
-#etapas > #caixa1{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1200px;
-    right: -780px;
-    border-radius: 30px;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-#etapas > #caixa1{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 350px;
-    top: -73%;
-    right: -52%;
-    border-radius: 30px;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas > #caixa1{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1200px;
-    right: -660px;
-    border-radius: 30px;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas > #caixa1{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1200px;
-    right: -780px;
-    border-radius: 30px;
-}
-}
-
-
-
-/*celular*/
-@media (min-width: 320px) and (max-width: 767.98px){
-#etapas > #caixa2{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1140px;
-    right: -240px;
-    border-radius: 30px;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-#etapas > #caixa2{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 350px;
-    top: -70%;
-    right:-2%;  
-    border-radius: 30px;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas > #caixa2{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1140px;
-    right: -120px;
-    border-radius: 30px;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas > #caixa2{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1140px;
-    right: -240px;
-    border-radius: 30px;
-}
-}
-
-/*celular*/
-@media (min-width: 320px) and (max-width: 767.98px){
-#etapas > #caixa3{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1080px;
-    right: -780px;
-    border-radius: 30px;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-#etapas > #caixa3{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 350px;
-    top: -67%;
-    right: -52%;
-    border-radius: 30px;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas > #caixa3{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1080px;
-    right: -660px;
-    border-radius: 30px;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas > #caixa3{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1080px;
-    right: -780px;
-    border-radius: 30px;
-}
-}
-
-/*celular*/
-@media (min-width: 320px) and (max-width: 767.98px){
-#etapas > #caixa4{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1020px;
-    right: -240px;
-    border-radius: 30px;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-#etapas > #caixa4{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 350px;
-    top: -64%;
-    left: 2vh;
-    border-radius: 30px;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas > #caixa4{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1020px;
-    right: -120px;
-    border-radius: 30px;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas > #caixa4{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -1020px;
-    right: -240px;
-    border-radius: 30px;
-}
-}
-
-/*celular*/
-@media (min-width: 320px) and (max-width: 767.98px){
-#etapas > #caixa5{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -960px;
-    right: -780px;
-    border-radius: 30px;
-}
-}
-
-/*celular e alguns tablets*/
-@media (min-width: 768px) and (max-width: 991.98px){
-#etapas > #caixa5{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 350px;
-    top: -61%;
-    right: -52%;
-    border-radius: 30px;
-}
-}
-
-/* notebook menores*/
-@media (min-width: 1280px) and (max-width: 1439.99px){
-#etapas > #caixa5{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -960px;
-    right: -660px;
-    border-radius: 30px;
-}
-}
-
-/* notebook*/
-@media (min-width: 1440px){
-#etapas > #caixa5{
-    position: relative;
-    background: linear-gradient(to right, #fa570c, #fa570c, #f77a2d);
-    height: 200px;
-    width: 500px;
-    top: -960px;
-    right: -780px;
-    border-radius: 30px;
-}
-}
-
-#etapas > #caixa1 > p{
-    padding: 15px;
+#fasitesc > div > p{
+    padding-top: 20px;
     text-align: justify;
+    font-size: 15px;
+    margin-top: 10px;
+}
 }
 
-#etapas > #caixa2 > p{
-    padding: 15px;
-    text-align: justify;
+/*celular*/
+@media (min-width: 320px) and (max-width: 767.98px){
+#fasitesc > div {
+    width: 310px;
+    height: 500px;
+    margin: auto;
+}
 }
 
-#etapas > #caixa3 > p{
-    padding: 15px;
-    text-align: justify;
-}
-
-#etapas > #caixa4 > p{
-    padding: 15px;
-    text-align: justify;
-}
-
-#etapas > #caixa5 > p{
-    padding: 15px;
-    text-align: justify;
-}
-
-#rodape{
+/*celular*/
+@media (min-width: 320px) and (max-width: 767.98px){
+#rodapé{
     background-color: black;
-    height: 70vh;
     width: 100%;
+    height: 500px;
+}
 }
