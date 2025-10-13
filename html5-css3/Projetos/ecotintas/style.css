@@ -455,8 +455,9 @@ body{
 #fasitesc{
     width: 100%;
     height: 100vh;
-    background-color: rgb(255, 255, 255);
-    background-image: url(imagens/splash\ vermelho\ de\ tinta\ na\ diagonal.png);
+    background-color: rgb(247, 214, 162);
+
+
 }
 
 /*celular*/
@@ -501,10 +502,20 @@ body{
 @media (min-width: 320px) and (max-width: 767.98px){
 #rodapé > p{
     color: white;
-    padding-top: 60px;
+    padding-top: 30px;
     margin-left: 10px;
-    font-size: 1.4em;
+    font-size: 1.2em;
 
+}
+}
+
+/*celular*/
+@media (min-width: 320px) and (max-width: 767.98px){
+#rodapé > img{
+    height: 40px;
+    width: 40px;
+    margin-left: 20px;
+    margin: 20px;
 }
 }
 
@@ -512,6 +523,5 @@ body{
 @media (min-width: 320px) and (max-width: 767.98px){
 #rodapé > p > a{
     color: white;
-    text-decoration: none;
 }
 }
