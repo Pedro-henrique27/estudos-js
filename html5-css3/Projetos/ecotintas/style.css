@@ -266,7 +266,9 @@ body{
 @media (min-width: 320px) and (max-width: 767.98px){
 #quem-somos > div > p{
     text-align: justify;
-    font-size: 10px;
+    font-size: 12px;
+    padding-top: 10px;
+    text-indent: 2em;
 }
 }
 
@@ -291,6 +293,8 @@ body{
 #quem-somos > div > p{
     text-align: justify;
     font-size: 20px;
+    text-indent: 2em;
+    padding-top: 10px;
 }
 }
 
@@ -419,7 +423,9 @@ body{
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #projeto > div > p{
-    font-size: 11px;
+    font-size: 12px;
+    text-indent: 2em;
+    padding-top: 10px;
 }
 }
 
@@ -434,13 +440,16 @@ body{
 @media (min-width: 1280px) and (max-width: 1439.99px){
 #projeto > div > p{
     font-size: 18px;
+    
 }
 }
 
 /* notebook*/
 @media (min-width: 1440px){
 #projeto > div > p{
-    font-size: 18px;
+    font-size: 20px;
+    text-indent: 2em;
+    padding-top: 10px;
 }
 }
 
@@ -460,6 +469,15 @@ body{
 
 }
 
+/* notebook*/
+@media (min-width: 1440px){
+#fasitesc > h1{
+    text-align: center;
+    font-size: 3em;
+    padding-top: 60px;
+}
+}
+
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #fasitesc > h1{
@@ -468,10 +486,34 @@ body{
     padding-top: 60px;
 }
 }
+/* notebook*/
+@media (min-width: 1440px){
+    #fasitesc > div{
+    box-shadow:  5px 5px 15px rgba(0, 0, 0, 0.471);
+    margin-top: 20px;
+    width: 500px;
+    margin: auto;
+
+}
+}
+
+/* notebook*/
+@media (min-width: 1440px){
+    #fasitesc > div > p{
+    background-color: rgba(255, 228, 196, 0.629);
+    padding: 20px;
+    text-align: justify;
+    font-size: 18px;
+    margin-top: 20px;
+    text-indent: 2em;
+    margin: auto;
+}
+}
 
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #fasitesc > div > p{
+    background-color: bisque;
     padding-top: 20px;
     text-align: justify;
     font-size: 15px;
@@ -489,12 +531,33 @@ body{
 }
 }
 
+/* notebook*/
+@media (min-width: 1440px){
+    #rodapé{
+    background-color: black;
+    width: 100%;
+    height: 400px;
+}
+}
+
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #rodapé{
     background-color: black;
     width: 100%;
     height: 400px;
+}
+}
+
+/* notebook*/
+@media (min-width: 1440px){
+    #rodapé > p{
+    color: white;
+    padding-top: 30px;
+    margin-left: 10px;
+    font-size: 1.2em;
+    
+
 }
 }
 
@@ -506,6 +569,17 @@ body{
     margin-left: 10px;
     font-size: 1.2em;
 
+
+}
+}
+
+/* notebook*/
+@media (min-width: 1440px){
+    #rodapé > img{
+    height: 40px;
+    width: 40px;
+    margin-left: 20px;
+    margin: 20px;
 }
 }
 
@@ -519,9 +593,31 @@ body{
 }
 }
 
+/* notebook*/
+@media (min-width: 1440px){
+    #rodapé > p > a{
+    color: white;
+
+}
+}
+
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #rodapé > p > a{
     color: white;
+}
+}
+
+/* notebook*/
+@media (min-width: 1440px){
+    #rodapé > hr{
+    width: 90%;
+}
+}
+
+/*celular*/
+@media (min-width: 320px) and (max-width: 767.98px){
+#rodapé > hr{
+     width: 300px;
 }
 }
