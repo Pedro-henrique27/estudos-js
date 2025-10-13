@@ -19,7 +19,7 @@ body{
  @media (min-width: 320px) and (max-width: 767.98px){
     #inicio{
     background-color: rgb(128, 49, 42);
-    background-image: url(imagens/splash.png);
+    background-image: url(splash.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -33,7 +33,7 @@ body{
  @media (min-width: 768px) and (max-width: 991.98px){
     #inicio{
     background-color: rgb(128, 49, 42);
-    background-image: url(imagens/splash.png);
+    background-image: url(splash.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -47,7 +47,7 @@ body{
 @media (min-width: 1280px) and (max-width: 1439.99px){
     #inicio{
     background-color: rgb(128, 49, 42);
-    background-image: url(imagens/splash.png);
+    background-image: url(splash.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -61,7 +61,7 @@ body{
  @media (min-width: 1440px){
     #inicio{
     background-color: rgb(128, 49, 42);
-    background-image: url(imagens/splash.png);
+    background-image: url(splash.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -96,7 +96,7 @@ body{
     width: 30%;
     margin-top: 0;
     padding-top: 0;
-    background-image: url(imagens/image\ 18.png);
+    background-image: url(image\ 18.png);
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -111,7 +111,7 @@ body{
     width: 35%;
     margin-top: 0;
     padding-top: 0;
-    background-image: url(imagens/image\ 18.png);
+    background-image: url(image\ 18.png);
     background-repeat: no-repeat;
     background-size: cover;
 } 
@@ -124,7 +124,7 @@ body{
     width: 100%;
     margin-top: 0;
     padding-top: 0;
-    background-image: url(imagens/image\ 18.png);
+    background-image: url(image\ 18.png);
     background-repeat: no-repeat;
 }
 }
@@ -137,7 +137,7 @@ body{
     width: 100%;
     margin-top: 0;
     padding-top: 0;
-    background-image: url(imagens/image\ 18.png);
+    background-image: url(image\ 18.png);
     background-repeat: no-repeat;
 } 
 }
@@ -307,7 +307,7 @@ body{
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #projeto{
-    background-image: url(imagens/image\ 15.png);
+    background-image: url(image\ 15.png);
     background-position: center bottom;
     background-repeat: no-repeat;
     background-size: cover;
@@ -320,7 +320,7 @@ body{
 /*celular e alguns tablets*/
 @media (min-width: 768px) and (max-width: 991.98px){
 #projeto{
-    background-image: url(imagens/image\ 15.png);
+    background-image: url(image\ 15.png);
     background-position: center bottom;
     background-repeat: no-repeat;
     background-size: cover;
@@ -333,7 +333,7 @@ body{
 /* notebook*/
 @media (min-width: 1280px){
 #projeto{
-    background-image: url(imagens/image\ 15.png);
+    background-image: url(image\ 15.png);
     background-position: center bottom;
     background-repeat: no-repeat;
     background-size: cover;
