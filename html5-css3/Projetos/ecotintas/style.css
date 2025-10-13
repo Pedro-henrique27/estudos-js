@@ -517,7 +517,7 @@ body{
     padding-top: 20px;
     text-align: justify;
     font-size: 15px;
-    margin-top: 10px;
+
     text-indent: 2em;
 }
 }
@@ -525,6 +525,7 @@ body{
 /*celular*/
 @media (min-width: 320px) and (max-width: 767.98px){
 #fasitesc > div {
+    box-shadow:  5px 5px 15px rgba(0, 0, 0, 0.471);
     width: 310px;
     height: 500px;
     margin: auto;
